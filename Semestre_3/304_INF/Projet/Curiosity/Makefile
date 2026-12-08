@@ -29,7 +29,7 @@ programme.o: programme.c programme.h type_pile.h
 
 interprete.o: interprete.c interprete.h environnement.h observateur.h programme.h type_pile.h robot.h terrain.h
 
-interprete%.o: interprete%.c interprete.h environnement.h observateur.h programme.h type_pile.h robot.h terrain.h
+interprete.o: interprete.c interprete.h environnement.h observateur.h programme.h type_pile.h robot.h terrain.h
 
 type_pile.o: type_pile.c type_pile.h
 
